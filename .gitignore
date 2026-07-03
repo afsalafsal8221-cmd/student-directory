@@ -1,0 +1,21 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directory
+node_modules
+
+# Production build
+dist
+
+# Environment variables
+.env
+.env.local
+
+# Editor folders
+.vscode
+.idea
+
+# macOS
+.DS_Store
